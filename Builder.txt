@@ -1,0 +1,1 @@
+The project shows how to use the Builder pattern in Java with a House class. The class has fields like walls, floors, windows, doors, garage, and garden, and the object can only be created through the Builder. The Builder has simple methods to set values and a build() method to create the house. In Main, I built one houses cottage and printed them for example.
